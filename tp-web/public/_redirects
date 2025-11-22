@@ -1,0 +1,8 @@
+# Cloudflare Pages SPA redirect rules
+# This ensures that all routes are handled by the React app
+
+# Handle all routes by serving index.html
+/*    /index.html   200
+
+# Optional: Add specific redirects if needed
+# /old-page    /new-page    301
